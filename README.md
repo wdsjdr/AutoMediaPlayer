@@ -2,6 +2,8 @@
 
 Android 12+ 智能座舱本地音乐播放器：一套状态驱动的双屏音频体验，覆盖本地曲库、有声书、网络电台、离线拼音搜索、车速门控与音频焦点管理（Kotlin / XML View / MediaPlayer / MediaSession）。
 
+> **课程项目说明**：AutoMediaPlayer 是课程学习期间完成的项目，不是商业产品，也没有量产或上车计划。课程结束后整理公开，仅供学习与交流。
+
 ![AutoMediaPlayer 封面](docs/images/auto-media-player-cover.webp)
 
 ## 项目亮点
