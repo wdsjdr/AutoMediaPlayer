@@ -1,0 +1,23 @@
+{
+  "_comment": "格式示例，非真实电台地址。公开版不内置任何电台 URL；如需内置清单，请复制本文件为 app/src/main/assets/radio/radio_stations.json 并按同样结构填入自己的 http(s) 直播流地址。字段说明：id 唯一字符串；name 电台名称；category 分类（如 交通/音乐/新闻/综合/文艺）；url 为 http:// 或 https:// 开头的直播流地址。",
+  "stations": [
+    {
+      "id": "example-traffic",
+      "name": "示例交通台",
+      "category": "交通",
+      "url": "https://example.com/stream/traffic"
+    },
+    {
+      "id": "example-music",
+      "name": "示例音乐台",
+      "category": "音乐",
+      "url": "https://example.com/stream/music.mp3"
+    },
+    {
+      "id": "example-news",
+      "name": "示例新闻台",
+      "category": "新闻",
+      "url": "https://example.com/stream/news"
+    }
+  ]
+}

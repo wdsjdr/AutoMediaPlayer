@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    v0.8.0 · UI fix — 4dp hairline track.
+    Both the empty track and the played span are pinned to a 4dp band and
+    centered vertically inside the SeekBar's 48dp touch target. Before this,
+    the clip had no gravity/height, so the played span was stretched to the
+    full 48dp height and read as a solid amber block.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@android:id/background"
+        android:gravity="center_vertical"
+        android:height="4dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/track_off" />
+            <corners android:radius="2dp" />
+        </shape>
+    </item>
+    <item
+        android:id="@android:id/progress"
+        android:gravity="center_vertical"
+        android:height="4dp">
+        <clip
+            android:clipOrientation="horizontal"
+            android:gravity="left|center_vertical">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/accent" />
+                <corners android:radius="2dp" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

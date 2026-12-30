@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- v0.9.0 安全：debug 构建才注册，用于 adb 注入演示车速（release 不包含） -->
+    <application>
+        <receiver
+            android:name=".safety.DriveSpeedProbeReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.example.automediaplayer.DEBUG_SPEED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".debug.BrowserProbeReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.example.automediaplayer.DEBUG_BROWSER_PROBE" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

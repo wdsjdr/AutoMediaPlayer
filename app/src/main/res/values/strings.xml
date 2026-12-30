@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoMediaPlayer</string>
+
+    <!-- Brand / top bar -->
+    <string name="brand">车载音乐</string>
+    <string name="brand_sub">车载音频</string>
+    <string name="top_breadcrumb">本地音乐</string>
+    <string name="local_badge">LOCAL</string>
+
+    <!-- Navigation -->
+    <string name="nav_play">正在播放</string>
+    <string name="nav_library">媒体库</string>
+    <string name="nav_settings">设置</string>
+    <string name="nav_innovation">创新预留</string>
+    <string name="innovation_detail">场景自适应 · 节拍可视化 · 独立音区</string>
+    <string name="version_label">v1.0.2 · 正式版</string>
+
+    <!-- v0.9.0 安全：驾驶模式 -->
+    <string name="drive_mode_active">行驶中 · 已限制搜索与设置</string>
+    <string name="drive_visualizer_blocked">行驶中不可进入可视化</string>
+    <string name="drive_visualizer_unknown">车速未知，已手动进入可视化</string>
+    <string name="drive_speed_unavailable">车速不可用，自动可视化已关闭</string>
+    <string name="drive_settings_blocked">行驶中不可打开设置</string>
+    <string name="drive_search_disabled_hint">行驶中不可搜索</string>
+
+    <!-- Player -->
+    <string name="now_playing">正在播放</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="playing">正在播放</string>
+    <string name="paused">已暂停</string>
+    <string name="cd_previous">上一首</string>
+    <string name="cd_next">下一首</string>
+    <string name="cd_play_mode">播放模式</string>
+    <string name="cd_cover">专辑封面</string>
+
+    <!-- Play modes -->
+    <string name="play_mode_sequence">顺序播放</string>
+    <string name="play_mode_loop_all">列表循环</string>
+    <string name="play_mode_shuffle">随机播放</string>
+    <string name="play_mode_repeat_one">单曲循环</string>
+
+    <!-- Queue -->
+    <string name="queue_title">播放队列</string>
+    <string name="queue_subtitle">顺序播放</string>
+    <string name="queue_empty">队列中还没有歌曲</string>
+    <string name="queue_count_placeholder">12 首</string>
+
+    <!-- Library -->
+    <string name="library_title">媒体库</string>
+    <string name="library_subtitle">本地扫描结果</string>
+    <string name="library_count_placeholder">12 首</string>
+    <string name="library_rescan">重新扫描</string>
+    <string name="cd_rescan">重新扫描媒体库</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_recent">最近添加</string>
+    <string name="filter_artist">艺术家</string>
+
+    <!-- Library status card -->
+    <string name="status_title_permission">需要媒体权限</string>
+    <string name="status_message_permission">授予本地媒体读取权限后，即可浏览并播放车机中的音乐。</string>
+    <string name="status_title_empty">媒体库还是空的</string>
+    <string name="status_message_empty">设备中暂未找到音乐，插入 U 盘或添加文件后重新扫描。</string>
+    <string name="btn_grant_permission">授予权限</string>
+    <string name="btn_retry">重试</string>
+    <string name="btn_scan">扫描本地音乐</string>
+    <string name="cd_status_icon">媒体库状态</string>
+    <string name="cd_scanning">正在扫描</string>
+
+    <!-- Library scan states -->
+    <string name="library_status_scanning_title">正在扫描本地音乐…</string>
+    <string name="library_status_scanning_message">正在读取设备中的音频文件…</string>
+    <string name="library_status_empty_title">未找到本地音乐</string>
+    <string name="library_status_empty_message">设备中没有发现可播放的音频文件，插入音乐后重新扫描。</string>
+    <string name="library_status_error_title">扫描失败</string>
+    <string name="library_status_permission_denied_message">未获得读取权限，请再次授权或到系统设置中开启。</string>
+    <string name="library_status_permission_action">去设置</string>
+    <string name="library_status_rescan_action">重新扫描</string>
+    <string name="library_subtitle_count">本地扫描结果 · 共 %1$d 首</string>
+    <string name="library_count_format">%1$d 首</string>
+    <string name="queue_count_format">%1$d 首</string>
+    <string name="queue_subtitle_count">%1$s · %2$d 首</string>
+
+    <!-- Placeholders / misc -->
+    <string name="demo_badge">DEMO</string>
+    <string name="demo_hint">UI 骨架 · 播放能力将在后续迭代接入</string>
+    <string name="unknown_artist">未知歌手</string>
+    <string name="unknown_album">未知专辑</string>
+    <string name="unknown_title">未知曲目</string>
+    <string name="no_song_selected">未选择曲目</string>
+    <string name="error_unknown">未知错误</string>
+    <string name="error_permission_required">缺少本地媒体读取权限</string>
+    <string name="time_zero">00:00</string>
+    <string name="settings_coming">设置页将在后续迭代接入</string>
+    <string name="innovation_coming">创新功能将在二期接入</string>
+
+    <!-- Playback state -->
+    <string name="play_state_loading">加载中</string>
+    <string name="play_state_playing">播放中</string>
+    <string name="play_state_paused">已暂停</string>
+    <string name="play_state_ready">待播放</string>
+    <string name="play_state_failed">播放失败</string>
+    <string name="playback_error_format">播放失败：%1$s</string>
+    <string name="player_album_suffix">%1$s</string>
+
+    <!-- Search / sort / library sync -->
+    <string name="search_hint">搜索歌曲、艺术家或专辑</string>
+    <string name="cd_search_clear">清除搜索</string>
+    <string name="cd_sort">排序方式</string>
+    <string name="sort_recent">最近添加</string>
+    <string name="sort_title">标题</string>
+    <string name="sort_artist">艺术家</string>
+    <string name="sort_duration">时长</string>
+    <string name="sort_current_format">排序：%1$s</string>
+    <string name="library_count_search_format">%1$d / %2$d 首</string>
+    <string name="library_subtitle_search">搜索命中 %1$d 首 · 共 %2$d 首</string>
+    <string name="library_status_search_empty_title">没有匹配的歌曲</string>
+    <string name="library_status_search_empty_message">未找到与“%1$s”相关的歌曲，试试其他关键词。</string>
+    <string name="library_current_removed">当前歌曲已从媒体库移除，已切换播放</string>
+
+    <!-- Playback error / skip notices -->
+    <string name="playback_skip_broken">已跳过无法播放的文件</string>
+    <string name="playback_all_broken">队列中的文件均无法播放</string>
+    <string name="playback_seek_pending">正在跳转，准备完成后生效</string>
+    <string name="error_playback_failed">播放失败</string>
+    <string name="error_playback_all_broken">队列中的文件均无法播放</string>
+    <string name="error_playback_media">MediaPlayer 错误（what=%1$d, extra=%2$d）</string>
+
+    <!-- P2 foreground service notification -->
+    <string name="notification_channel_playback">播放控制</string>
+    <string name="notification_channel_playback_desc">后台播放时的歌曲信息与播放控制</string>
+
+    <!-- v0.5.1 theme switcher -->
+    <string name="settings_theme_title">主题外观</string>
+    <string name="settings_theme_hint">浅色 / 暗夜 / 跟随系统，切换后立即生效</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">暗夜</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_cancel">取消</string>
+
+    <!-- v0.8.2 i18n language switcher -->
+    <string name="settings_section_language">语言</string>
+    <string name="settings_section_language_hint">切换后立即生效</string>
+    <string name="settings_language_system">跟随系统</string>
+    <string name="settings_language_zh">简体中文</string>
+    <string name="settings_language_en">English</string>
+    <string name="cd_language_system">跟随系统语言</string>
+    <string name="cd_language_zh">切换到简体中文</string>
+    <string name="cd_language_en">Switch to English</string>
+
+    <!-- v0.6.0 P5 audio focus notices -->
+    <string name="focus_denied">其他应用正在占用音频焦点，暂时无法播放</string>
+    <string name="focus_lost">播放已交还系统，需要手动继续</string>
+    <string name="focus_paused">音频焦点被暂时占用，已暂停</string>
+    <string name="focus_ducked">已降低音量（其他应用正在发声）</string>
+    <string name="focus_resumed">已恢复播放</string>
+
+    <!-- v0.6.0 P5 passenger presentation -->
+    <string name="passenger_badge">副驾</string>
+    <string name="passenger_title">副驾控制</string>
+    <string name="passenger_empty">暂无正在播放的曲目</string>
+    <string name="passenger_queue_format">队列 %1$d 首</string>
+    <string name="passenger_queue_next_format">队列 %1$d 首 · 下一首 %2$s</string>
+    <string name="passenger_rewind_10">-10s</string>
+    <string name="passenger_forward_10">+10s</string>
+    <string name="cd_passenger_rewind_10">后退 10 秒</string>
+    <string name="cd_passenger_forward_10">前进 10 秒</string>
+    <string name="cd_passenger_close">关闭副驾屏并释放显示</string>
+    <string name="passenger_released">副驾屏已释放，可点顶部“副驾屏”重新打开</string>
+
+    <!-- v0.7.0 INN settings screen -->
+    <string name="settings_title">设置</string>
+    <string name="settings_subtitle">外观 · 语言 · 创新功能 · 音频修正 · 关于</string>
+    <string name="cd_settings_back">返回主界面</string>
+    <string name="settings_section_appearance">外观</string>
+    <string name="settings_section_appearance_hint">切换后立即生效，并记住你的选择</string>
+    <string name="settings_section_innovation">创新功能</string>
+    <string name="settings_section_innovation_hint">可视化已接入，可在此开关或直接预览；副驾屏支持歌词与封面回退</string>
+    <string name="settings_innovation_visualizer">音频可视化</string>
+    <string name="settings_innovation_visualizer_desc">无操作约 15 秒后自动进入，也可手动打开</string>
+    <string name="settings_innovation_pet">副驾歌姬</string>
+    <string name="settings_innovation_pet_desc">公开版未内置歌姬模型与运行时，开启后副驾屏仍会自动回退显示专辑封面</string>
+    <string name="settings_innovation_pet_hint">仅在副驾屏显示，驾驶屏不出现</string>
+    <string name="settings_innovation_visualizer_preview">预览</string>
+    <string name="cd_visualizer_preview">预览音频可视化</string>
+    <string name="visualizer_eyebrow">NOW PLAYING</string>
+    <string name="visualizer_hint">跟随播放进度合成的节奏画面，不录制麦克风</string>
+    <string name="cd_visualizer_close">关闭可视化</string>
+    <string name="settings_section_audio">音频修正</string>
+    <string name="settings_section_audio_hint">均衡器作用于当前播放，切歌后自动重新绑定</string>
+    <string name="eq_preset_off">关闭</string>
+    <string name="eq_preset_pop">流行</string>
+    <string name="eq_preset_rock">摇滚</string>
+    <string name="eq_preset_vocal">人声</string>
+    <string name="eq_preset_bass">低音增强</string>
+    <string name="settings_eq_current_format">当前预设：%1$s</string>
+    <string name="settings_eq_bass">低音</string>
+    <string name="settings_eq_treble">高音</string>
+    <string name="settings_eq_value_format">%1$+d</string>
+    <string name="settings_eq_reset">恢复默认</string>
+    <string name="settings_eq_reset_done">已恢复默认音色</string>
+    <string name="settings_eq_status_ok">均衡器已连接</string>
+    <string name="settings_eq_status_unsupported">设备不支持均衡器</string>
+    <string name="settings_eq_status_saved">已保存 · 播放时生效</string>
+    <string name="settings_eq_status_saved_unsupported">设备不支持均衡器，预设仅保存</string>
+    <string name="settings_eq_applied_toast">已切换到%1$s，播放时生效</string>
+    <string name="settings_eq_unsupported_toast">设备不支持均衡器，预设已保存但不会生效</string>
+    <string name="settings_eq_state_selected">已选中</string>
+    <string name="settings_eq_state_unselected">未选中</string>
+    <string name="settings_section_bluetooth">蓝牙音频</string>
+    <string name="settings_bluetooth_title">蓝牙设置</string>
+    <string name="settings_bluetooth_desc">在系统设置中配对设备；播放会自动切换到蓝牙输出</string>
+    <string name="settings_bluetooth_open_failed">此设备没有蓝牙设置页面</string>
+    <string name="cd_bluetooth_row">打开系统蓝牙设置</string>
+    <string name="settings_section_about">关于</string>
+    <string name="settings_about_theme_format">当前主题：%1$s</string>
+    <string name="settings_about_device_format">设备：%1$s · Android %2$s</string>
+    <string name="settings_about_storage_format">媒体库：本机存储 · %1$d 首曲目</string>
+    <string name="settings_about_hint">AutoMediaPlayer 车载本地播放器 · 无网络也能播</string>
+
+    <!-- v0.8.0 UI additions -->
+    <string name="cd_visualizer_open">打开音频可视化</string>
+    <string name="visualizer_entry">可视化</string>
+    <string name="settings_about_pet_credit">副驾歌姬：公开版未内置歌姬模型与运行时，副驾屏自动回退显示专辑封面</string>
+<string name="mode_description_format">播放模式：%1$s</string>
+
+    <!-- v0.8.5 passenger display reopen -->
+    <string name="passenger_open_action">副驾屏</string>
+    <string name="cd_passenger_open">打开副驾屏</string>
+    <string name="passenger_opened">副驾屏已打开</string>
+    <string name="passenger_no_display">未检测到副驾屏</string>
+<!-- v0.9.1 有声书 -->
+    <string name="tab_music">音乐</string>
+    <string name="tab_audiobook">有声书</string>
+    <string name="search_hint_audiobook">搜索有声书</string>
+    <string name="audiobook_badge">书</string>
+    <string name="audiobook_speed_default">1.0×</string>
+    <string name="audiobook_speed_notice">播放速度 %1$s</string>
+    <string name="cd_audiobook_speed">播放速度 %1$s，点按切换</string>
+    <string name="audiobook_resume_notice">从 %1$s 继续</string>
+    <string name="library_count_audiobook_format">%1$d 部</string>
+    <string name="library_subtitle_audiobook_count">本地有声书 · 共 %1$d 部</string>
+    <string name="library_count_search_audiobook_format">%1$d / %2$d 部</string>
+    <string name="library_subtitle_audiobook_search">搜索命中 %1$d 部 · 共 %2$d 部</string>
+    <string name="library_status_audiobook_empty_title">没有有声书</string>
+    <string name="library_status_audiobook_empty_message">把有声书放进「Music/Audiobooks」目录后重新扫描，即可在这里连续收听。</string>
+    <string name="library_status_music_empty_title">没有音乐</string>
+    <string name="library_status_music_empty_message">当前媒体库只有有声书，切到「有声书」页签即可收听。</string>
+<!-- v0.9.2 · LRC 歌词 -->
+    <string name="lyrics_empty">暂无歌词</string>
+    <string name="cd_lyrics">歌词</string>
+    <!-- v0.9.4 · 设置页分类导航 / 恢复默认设置 / 副驾设置入口 -->
+    <string name="settings_category_appearance">外观</string>
+    <string name="settings_category_audio">音频</string>
+    <string name="settings_category_language">语言</string>
+    <string name="settings_category_innovation">创新</string>
+    <string name="settings_category_about">关于</string>
+    <string name="settings_reset_all">恢复默认设置</string>
+    <string name="settings_reset_all_confirm_title">恢复默认设置</string>
+    <string name="settings_reset_all_confirm_message">将把主题、语言、均衡器与创新开关恢复为默认值。不会删除歌曲，也不会重置播放进度。</string>
+    <string name="settings_reset_all_done">已恢复默认设置</string>
+    <string name="settings_pet_credit_short">公开版未内置副驾歌姬模型，副驾屏自动回退显示专辑封面</string>
+    <string name="cd_passenger_settings">打开设置</string>
+    <string name="passenger_settings_unavailable">无法在副驾屏打开设置</string>
+    <!-- v0.9.7 · 副驾完整主界面 -->
+    <string name="passenger_open_main">点歌</string>
+    <string name="cd_passenger_open_main">在副驾屏打开完整主界面</string>
+    <string name="passenger_main_unavailable">无法在副驾屏打开主界面</string>
+    <!-- v0.9.5 · 有声书多章节 -->
+    <string name="audiobook_book_chapters">共 %1$d 章</string>
+    <string name="audiobook_book_progress">已听至 第%1$d章 %2$s</string>
+    <string name="audiobook_not_started">未开始</string>
+    <string name="audiobook_chapter_label">第%1$d章</string>
+    <string name="audiobook_chapter_current">%1$s · 当前</string>
+    <string name="audiobook_chapter_progress">%1$s · 已听至 %2$s</string>
+    <string name="cd_audiobook_book">打开《%1$s》的章节列表</string>
+    <string name="cd_audiobook_chapter">播放第%1$d章 %2$s</string>
+    <string name="audiobook_back_to_books">返回书目</string>
+    <!-- v0.9.6 · 自绘键盘 / 拼音输入 -->
+    <string name="keyboard_language_cn">中</string>
+    <string name="keyboard_language_en">英</string>
+    <string name="keyboard_language_toggle">切换中文 / 英文输入</string>
+    <string name="keyboard_numbers">123</string>
+    <string name="keyboard_letters">ABC</string>
+    <string name="cd_keyboard_numbers">切换到数字符号键盘</string>
+    <string name="cd_keyboard_letters">切换到字母键盘</string>
+    <string name="keyboard_space">空格</string>
+    <string name="keyboard_backspace">退格</string>
+    <string name="keyboard_search">完成</string>
+    <string name="keyboard_hide">收起键盘</string>
+    <string name="keyboard_candidates_empty">拼音候选将显示在这里</string>
+    <string name="keyboard_candidate_cd">选择候选词 %1$s</string>
+    <!-- v0.9.8 · 网络电台 -->
+    <string name="tab_radio">电台</string>
+    <string name="radio_search_hint">搜索电台</string>
+    <string name="radio_network">网络电台</string>
+    <string name="radio_live">直播</string>
+    <string name="radio_connecting">连接中…</string>
+    <string name="radio_playing">直播中</string>
+    <string name="radio_connect_failed">电台连接失败 · 点此重试</string>
+    <string name="radio_connect_timeout">电台连接超时</string>
+    <string name="radio_retry">重试</string>
+    <string name="radio_lyric_placeholder">直播电台 · 暂无歌词</string>
+    <string name="radio_add_url">添加电台</string>
+    <string name="radio_add_title">添加自定义电台</string>
+    <string name="radio_url_hint">粘贴直播流地址（http:// 或 https://）</string>
+    <string name="radio_url_invalid">地址无效，请填写 http 或 https 开头的直播流</string>
+    <string name="radio_custom_badge">自定义</string>
+    <string name="radio_badge">台</string>
+    <string name="radio_count_format">%1$d 台</string>
+    <string name="radio_count_search_format">%1$d / %2$d 台</string>
+    <string name="radio_subtitle_count">网络电台 · 共 %1$d 台</string>
+    <string name="radio_subtitle_search">搜索命中 %1$d 台 · 共 %2$d 台</string>
+    <string name="radio_empty_title">暂无电台</string>
+    <string name="radio_empty_message">内置清单加载失败时，可以用「添加电台」粘贴自己的直播流地址。</string>
+    <string name="radio_search_empty_title">没有找到电台</string>
+    <string name="radio_search_empty_message">没有电台匹配「%1$s」，换个关键词或分类试试。</string>
+    <string name="radio_add_blocked">行驶中不能添加电台</string>
+    <string name="radio_add_success">已添加电台「%1$s」</string>
+    <string name="radio_cancel">取消</string>
+    <string name="radio_confirm">添加</string>
+    <string name="cd_radio_add">添加自定义电台</string>
+    <string name="cd_radio_live">直播电台</string>
+
+    <!-- v0.10.0 · 副驾歌姬与自绘歌词 -->
+    <string name="mascot_bubble_1">这句好好听～</string>
+    <string name="mascot_bubble_2">跟着我一起唱！</string>
+    <string name="mascot_bubble_3">高音要来了哦～</string>
+    <string name="mascot_bubble_4">这鼓点好带感！</string>
+    <string name="mascot_bubble_5">今天也要开心听歌</string>
+    <string name="mascot_bubble_6">副驾专座，请系好安全带</string>
+    <string name="passenger_lyrics_drag_hint">拖动浏览 · 松手回到当前</string>
+    <string name="usb_mounted_refreshing">已检测到 USB 存储，正在刷新曲库</string>
+    <string name="usb_removed_notice">USB 存储已拔出，已移除对应曲目</string>
+    <string name="usb_removed_playing_paused">USB 存储已拔出，播放已暂停</string>
+    <string name="usb_installer_skipped">已跳过系统安装分区</string>
+</resources>

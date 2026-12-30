@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        v0.8.0 · UI — 网易云风格配色（暗夜）。
+        红 = 主操作 / 进度；蓝 = 信息；粉 = 正在播放 / 选中。token 名与浅色一致。
+    -->
+    <color name="bg_root">#0A0F14</color>
+    <color name="bg_deep">#0E151C</color>
+    <color name="surface">#141C25</color>
+    <color name="surface_alt">#1A2530</color>
+    <color name="surface_elevated">#223140</color>
+
+    <color name="accent">#FF4D4D</color>
+    <color name="accent_strong">#FF7A7A</color>
+    <!-- v1.0.2 夜间实心强调底色：白字对比度分别为 6.94:1 / 7.46:1（避免亮红 #FF4D4D 配白字仅 3.27:1） -->
+    <color name="accent_solid">#B31414</color>
+    <color name="accent_solid_strong">#8F1010</color>
+    <color name="accent_soft">#26FF4D4D</color>
+    <color name="accent_border">#66FF4D4D</color>
+    <color name="accent_ghost">#1AFF4D4D</color>
+
+    <color name="blue">#5AA9E6</color>
+    <color name="blue_soft">#1A5AA9E6</color>
+    <color name="pink">#FF7BA6</color>
+    <color name="pink_soft">#1AFF7BA6</color>
+
+    <color name="text_primary">#F2F5F7</color>
+    <color name="text_secondary">#B4C0CC</color>
+    <color name="text_tertiary">#8695A3</color>
+    <color name="text_placeholder">#93A2B0</color>
+    <!-- v0.9.2 · 冷灰蓝警告（暗夜）：保持低饱和，不抢播放控制 -->
+    <color name="warning_surface">#1B2530</color>
+    <color name="text_warning_muted">#93A3B8</color>
+
+    <color name="border">#26323F</color>
+    <color name="divider">#1F2933</color>
+    <color name="chip_fill">#16FFFFFF</color>
+    <color name="track_off">#5C6D80</color>
+
+    <color name="success">#4ADE80</color>
+    <color name="danger">#FF6B6B</color>
+    <color name="focus">#5AA9E6</color>
+    <color name="scrim">#B3000000</color>
+
+    <color name="play_icon">#FFFFFF</color>
+    <!-- 暗夜选中 chip 用更深的红，保证白字对比度 >= 4.5:1 -->
+    <color name="chip_selected_fill">#B31414</color>
+    <color name="text_on_accent">#FFFFFF</color>
+    <color name="cover_start">#23313F</color>
+    <color name="cover_end">#141C25</color>
+    <color name="cover_glyph">#A6FF4D4D</color>
+    <color name="cover_outline">#33FFFFFF</color>
+    <color name="cover_meta">#CCF2F5F7</color>
+    <color name="cover_glow_start">#59FF4D4D</color>
+    <color name="cover_glow_end">#00FF4D4D</color>
+    <color name="fade_transparent">#00141C25</color>
+    <color name="play_indicator">@color/pink</color>
+    <color name="play_indicator_soft">#26FF7BA6</color>
+    <color name="ripple_accent">#26FF4D4D</color>
+    <color name="ripple_light">#1FFFFFFF</color>
+    <color name="ripple_dark">#33FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="viz_bg">#04080D</color>
+    <color name="viz_text">#F2F5F7</color>
+    <color name="viz_text_dim">#A9B6C2</color>
+    <color name="viz_bar_red">#FF5A5A</color>
+    <color name="viz_bar_pink">#FF8FB1</color>
+    <color name="viz_bar_blue">#5AA9E6</color>
+    <color name="viz_ring">#1FFFFFFF</color>
+
+    <!-- v0.10.0 · 副驾歌姬舞台（夜间深蓝渐变） -->
+    <color name="mascot_stage_start">#1B2B3D</color>
+    <color name="mascot_stage_end">#0C141D</color>
+
+    <color name="bg_surface">@color/surface</color>
+    <color name="bg_surface_high">@color/surface_alt</color>
+    <color name="bg_nav_selected">@color/surface_elevated</color>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v0.8.1 · 可视化 FFT 回退提示 -->
+    <string name="viz_fft_synthetic">未授权音频分析，使用模拟频谱</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.10.0 · 副驾歌姬舞台：暖白 / 深蓝渐变底 + 细描边，圆角 16dp -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient android:angle="315" android:startColor="@color/mascot_stage_start" android:endColor="@color/mascot_stage_end" />
+    <corners android:radius="16dp" />
+    <stroke android:width="1dp" android:color="@color/border" />
+</shape>

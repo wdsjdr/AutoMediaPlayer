@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v0.8.0 · UI — "Tide" spacing: 4dp base, generous horizontal rhythm on a 1920x720 screen -->
+    <dimen name="space_2">2dp</dimen>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_6">6dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+    <dimen name="space_40">40dp</dimen>
+    <dimen name="space_48">48dp</dimen>
+    <dimen name="space_56">56dp</dimen>
+
+    <!-- Radii: tight and architectural instead of bubbly cards -->
+    <dimen name="radius_small">4dp</dimen>
+    <dimen name="radius_card">6dp</dimen>
+    <dimen name="radius_panel">8dp</dimen>
+    <dimen name="radius_cover">10dp</dimen>
+    <dimen name="radius_small_cover">6dp</dimen>
+    <dimen name="radius_pill">8dp</dimen>
+
+    <!-- Canvas regions -->
+    <dimen name="safe_inset">24dp</dimen>
+    <dimen name="top_bar_height">72dp</dimen>
+    <dimen name="rail_width">0dp</dimen>
+    <dimen name="queue_width">460dp</dimen>
+    <dimen name="panel_gap">28dp</dimen>
+    <dimen name="panel_padding">24dp</dimen>
+    <dimen name="content_padding_h">32dp</dimen>
+    <dimen name="content_padding_v">16dp</dimen>
+
+    <!-- Components -->
+    <dimen name="nav_item_height">64dp</dimen>
+    <dimen name="nav_item_radius">6dp</dimen>
+    <dimen name="nav_indicator_width">4dp</dimen>
+    <dimen name="touch_target">64dp</dimen>
+    <dimen name="icon_sm">20dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_lg">30dp</dimen>
+    <dimen name="icon_xl">40dp</dimen>
+
+    <!-- Square cover cap; SquareFrameLayout shrinks it to the row height when needed. -->
+    <dimen name="cover_size">232dp</dimen>
+    <dimen name="cover_frame">232dp</dimen>
+    <dimen name="cover_small">56dp</dimen>
+    <dimen name="play_button_size">88dp</dimen>
+    <dimen name="play_button_padding">28dp</dimen>
+
+    <!-- 传输按钮统一尺寸：主界面与可视化共用（72dp 上一/下一首，88dp 播放/暂停） -->
+    <dimen name="transport_button_size">64dp</dimen>
+    <dimen name="transport_button_padding">14dp</dimen>
+    <dimen name="transport_row_height">88dp</dimen>
+    <dimen name="control_height">56dp</dimen>
+    <dimen name="control_min_width">144dp</dimen>
+
+    <dimen name="row_library">64dp</dimen>
+    <dimen name="library_fade_height">16dp</dimen>
+    <dimen name="queue_fade_height">32dp</dimen>
+    <dimen name="row_queue">72dp</dimen>
+    <dimen name="playing_bar_width">4dp</dimen>
+    <dimen name="chip_height">56dp</dimen>
+    <dimen name="status_card_width">560dp</dimen>
+
+    <!-- Type scale: condensed numerals for time, medium for titles -->
+    <dimen name="text_display">40sp</dimen>
+    <dimen name="text_h1">34sp</dimen>
+    <dimen name="text_h2">26sp</dimen>
+    <dimen name="text_section">28sp</dimen>
+    <dimen name="text_body_md">19sp</dimen>
+    <dimen name="text_body">21sp</dimen>
+    <dimen name="text_body_sm">18sp</dimen>
+    <dimen name="text_label">16sp</dimen>
+    <dimen name="text_caption">14sp</dimen>
+    <dimen name="text_time">17sp</dimen>
+    <dimen name="text_micro">12sp</dimen>
+    <dimen name="text_cover_glyph">120sp</dimen>
+</resources>

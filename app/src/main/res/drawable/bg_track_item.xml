@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_activated="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/pink_soft" />
+                    <corners android:radius="@dimen/radius_small" />
+                </shape>
+            </item>
+            <item android:gravity="start|center_vertical" android:width="@dimen/playing_bar_width" android:height="36dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/play_indicator" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/transparent" />
+            <corners android:radius="@dimen/radius_small" />
+        </shape>
+    </item>
+</selector>

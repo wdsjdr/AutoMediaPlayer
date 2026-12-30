@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.8.1 · 主播放键：聚焦时提高一档亮度（accent_strong），不改尺寸/位置。 -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/ripple_dark">
+    <item>
+        <selector>
+            <item android:state_focused="true">
+                <shape android:shape="oval">
+                    <solid android:color="@color/accent_solid_strong" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="@color/accent_solid" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+</ripple>

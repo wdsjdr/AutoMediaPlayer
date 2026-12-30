@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        v0.8.0 · UI — 网易云风格配色（浅色）。
+        红 = 主操作 / 进度 / 播控；蓝 = 信息 / 搜索 / 链接；粉 = 正在播放 / 选中。
+        保留 Tide 的布局与 token 名，仅把 accent 从琥珀改回红色系。
+    -->
+    <color name="bg_root">#F3EFE7</color>
+    <color name="bg_deep">#EAE5DB</color>
+    <color name="surface">#FBF8F2</color>
+    <color name="surface_alt">#F0EBE1</color>
+    <color name="surface_elevated">#FFFFFF</color>
+
+    <!-- 主操作：网易云红，纸底上 >= 4.5:1 -->
+    <color name="accent">#C20C0C</color>
+    <color name="accent_strong">#8E0808</color>
+    <!-- v1.0.2 实心强调底色（承载白色文字/图标，浅色 6.27:1；强调色 accent 仍用于文字/细线） -->
+    <color name="accent_solid">#C20C0C</color>
+    <color name="accent_solid_strong">#8E0808</color>
+    <color name="accent_soft">#1AC20C0C</color>
+    <color name="accent_border">#66C20C0C</color>
+    <color name="accent_ghost">#14C20C0C</color>
+
+    <!-- 信息 / 搜索：链接蓝 -->
+    <color name="blue">#0C73C2</color>
+    <color name="blue_soft">#1A0C73C2</color>
+    <!-- 正在播放 / 选中：粉 -->
+    <color name="pink">#D63C6A</color>
+    <color name="pink_soft">#1AD63C6A</color>
+
+    <color name="text_primary">#1B1A17</color>
+    <color name="text_secondary">#57534A</color>
+    <color name="text_tertiary">#6F6A5F</color>
+    <color name="text_placeholder">#7C766B</color>
+    <!-- v0.9.2 · 冷灰蓝警告：低饱和、低对比，避免鲜艳色分散注意力 -->
+    <color name="warning_surface">#E8EDF3</color>
+    <color name="text_warning_muted">#5F6E80</color>
+
+    <color name="border">#DDD6C8</color>
+    <color name="divider">#E4DED1</color>
+    <color name="chip_fill">#0F1B1A17</color>
+    <color name="track_off">#7C8A9C</color>
+
+    <color name="success">#15803D</color>
+    <color name="danger">#C20C0C</color>
+    <color name="focus">#0C73C2</color>
+    <color name="scrim">#66000000</color>
+
+    <color name="play_icon">#FFFFFF</color>
+    <!-- 选中 chip 的实底与文字：红底白字，选中文字在任何主题下都不与底色混同 -->
+    <color name="chip_selected_fill">#C20C0C</color>
+    <color name="text_on_accent">#FFFFFF</color>
+    <color name="cover_start">#E8E1D3</color>
+    <color name="cover_end">#D6CCB9</color>
+    <color name="cover_glyph">#59C20C0C</color>
+    <color name="cover_outline">#14000000</color>
+    <color name="cover_meta">#CC1B1A17</color>
+    <color name="cover_glow_start">#33C20C0C</color>
+    <color name="cover_glow_end">#00C20C0C</color>
+    <color name="fade_transparent">#00FBF8F2</color>
+    <color name="play_indicator">@color/pink</color>
+    <color name="play_indicator_soft">#26D63C6A</color>
+    <color name="ripple_accent">#26C20C0C</color>
+    <color name="ripple_light">#14000000</color>
+    <color name="ripple_dark">#33FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Fullscreen visualizer is always deep-sea dark, independent of the theme -->
+    <color name="viz_bg">#04080D</color>
+    <color name="viz_text">#F2F5F7</color>
+    <color name="viz_text_dim">#A9B6C2</color>
+    <color name="viz_bar_red">#FF5A5A</color>
+    <color name="viz_bar_pink">#FF8FB1</color>
+    <color name="viz_bar_blue">#5AA9E6</color>
+    <color name="viz_ring">#1FFFFFFF</color>
+
+    <!-- v0.10.0 · 副驾歌姬舞台（浅色暖白渐变） -->
+    <color name="mascot_stage_start">#FFFDF8</color>
+    <color name="mascot_stage_end">#EFE5D4</color>
+
+    <color name="bg_surface">@color/surface</color>
+    <color name="bg_surface_high">@color/surface_alt</color>
+    <color name="bg_nav_selected">@color/surface_elevated</color>
+</resources>

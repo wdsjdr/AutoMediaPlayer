@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.8.0 · UI — 主题选择弹窗内容。全部 id 保持不变。 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/space_4"
+    android:paddingBottom="@dimen/space_8">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/space_24"
+        android:paddingEnd="@dimen/space_24"
+        android:paddingBottom="@dimen/space_12"
+        android:text="@string/settings_theme_hint"
+        android:textColor="@color/text_tertiary"
+        android:textSize="@dimen/text_caption" />
+
+    <LinearLayout
+        android:id="@+id/rowThemeLight"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/row_queue"
+        android:layout_marginStart="@dimen/space_8"
+        android:layout_marginEnd="@dimen/space_8"
+        android:background="@drawable/bg_theme_row"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/space_16"
+        android:paddingEnd="@dimen/space_16">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/settings_theme_light"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_body_sm" />
+
+        <ImageView
+            android:id="@+id/checkThemeLight"
+            android:layout_width="@dimen/icon_sm"
+            android:layout_height="@dimen/icon_sm"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check"
+            android:tint="@color/accent"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/rowThemeDark"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/row_queue"
+        android:layout_marginStart="@dimen/space_8"
+        android:layout_marginEnd="@dimen/space_8"
+        android:background="@drawable/bg_theme_row"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/space_16"
+        android:paddingEnd="@dimen/space_16">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/settings_theme_dark"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_body_sm" />
+
+        <ImageView
+            android:id="@+id/checkThemeDark"
+            android:layout_width="@dimen/icon_sm"
+            android:layout_height="@dimen/icon_sm"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check"
+            android:tint="@color/accent"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/rowThemeSystem"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/row_queue"
+        android:layout_marginStart="@dimen/space_8"
+        android:layout_marginEnd="@dimen/space_8"
+        android:background="@drawable/bg_theme_row"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/space_16"
+        android:paddingEnd="@dimen/space_16">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/settings_theme_system"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_body_sm" />
+
+        <ImageView
+            android:id="@+id/checkThemeSystem"
+            android:layout_width="@dimen/icon_sm"
+            android:layout_height="@dimen/icon_sm"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check"
+            android:tint="@color/accent"
+            android:visibility="invisible" />
+    </LinearLayout>
+</LinearLayout>

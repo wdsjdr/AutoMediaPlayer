@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    v0.9.8 · 电台列表行。
+    与 item_music 同一行高 / 同一激活底色（bg_track_item 左色条），
+    左侧角标列复用「台 / 自定义」，右侧固定显示「直播」——电台没有时长。
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/row_library"
+    android:background="@drawable/bg_track_item"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/space_12"
+    android:paddingEnd="@dimen/space_12">
+
+    <TextView
+        android:id="@+id/textRadioBadge"
+        android:layout_width="@dimen/space_40"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:maxLines="2"
+        android:text="@string/radio_badge"
+        android:textColor="@color/text_tertiary"
+        android:textSize="@dimen/text_caption"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@+id/viewRadioPlayingBar"
+        android:layout_width="@dimen/playing_bar_width"
+        android:layout_height="@dimen/space_32"
+        android:layout_marginEnd="@dimen/space_8"
+        android:background="@drawable/bg_play_indicator"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_12"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textRadioTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_body_sm"
+            tools:text="CNR-1 中国之声" />
+
+        <TextView
+            android:id="@+id/textRadioCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_caption"
+            tools:text="新闻" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textRadioLive"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_12"
+        android:background="@drawable/bg_chip"
+        android:fontFamily="sans-serif-condensed"
+        android:paddingStart="@dimen/space_12"
+        android:paddingTop="@dimen/space_2"
+        android:paddingEnd="@dimen/space_12"
+        android:paddingBottom="@dimen/space_2"
+        android:text="@string/radio_live"
+        android:textColor="@color/accent"
+        android:textSize="@dimen/text_caption" />
+</LinearLayout>

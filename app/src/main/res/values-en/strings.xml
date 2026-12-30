@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoMediaPlayer</string>
+
+    <!-- Brand / top bar -->
+    <string name="brand">Car Music</string>
+    <string name="brand_sub">Car Audio</string>
+    <string name="top_breadcrumb">Local Music</string>
+    <string name="local_badge">LOCAL</string>
+
+    <!-- Navigation -->
+    <string name="nav_play">Now Playing</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_innovation">Innovation</string>
+    <string name="innovation_detail">Adaptive scenes · Beat visualizer · Zone audio</string>
+    <string name="version_label">v1.0.2 · Release</string>
+
+    <!-- v0.9.0 safety: driving mode -->
+    <string name="drive_mode_active">Driving · Search and settings limited</string>
+    <string name="drive_visualizer_blocked">Visualizer is unavailable while driving</string>
+    <string name="drive_visualizer_unknown">Speed unavailable; opening visualizer manually</string>
+    <string name="drive_speed_unavailable">Speed unavailable; auto visualizer is disabled</string>
+    <string name="drive_settings_blocked">Settings are unavailable while driving</string>
+    <string name="drive_search_disabled_hint">Search is disabled while driving</string>
+
+    <!-- Player -->
+    <string name="now_playing">Now Playing</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="playing">Playing</string>
+    <string name="paused">Paused</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_play_mode">Playback mode</string>
+    <string name="cd_cover">Album cover</string>
+
+    <!-- Play modes -->
+    <string name="play_mode_sequence">In Order</string>
+    <string name="play_mode_loop_all">Loop All</string>
+    <string name="play_mode_shuffle">Shuffle</string>
+    <string name="play_mode_repeat_one">Repeat One</string>
+
+    <!-- Queue -->
+    <string name="queue_title">Queue</string>
+    <string name="queue_subtitle">In Order</string>
+    <string name="queue_empty">No songs in the queue yet</string>
+    <string name="queue_count_placeholder">12 songs</string>
+
+    <!-- Library -->
+    <string name="library_title">Library</string>
+    <string name="library_subtitle">Local scan results</string>
+    <string name="library_count_placeholder">12 songs</string>
+    <string name="library_rescan">Rescan</string>
+    <string name="cd_rescan">Rescan library</string>
+    <string name="filter_all">All</string>
+    <string name="filter_recent">Recently Added</string>
+    <string name="filter_artist">Artist</string>
+
+    <!-- Library status card -->
+    <string name="status_title_permission">Media permission required</string>
+    <string name="status_message_permission">Grant local media access to browse and play music on this device.</string>
+    <string name="status_title_empty">Your library is empty</string>
+    <string name="status_message_empty">No music found on this device. Insert a USB drive or add files, then rescan.</string>
+    <string name="btn_grant_permission">Grant Access</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_scan">Scan Local Music</string>
+    <string name="cd_status_icon">Library status</string>
+    <string name="cd_scanning">Scanning</string>
+
+    <!-- Library scan states -->
+    <string name="library_status_scanning_title">Scanning local music…</string>
+    <string name="library_status_scanning_message">Reading audio files on this device…</string>
+    <string name="library_status_empty_title">No local music found</string>
+    <string name="library_status_empty_message">No playable audio files were found on this device. Add music, then rescan.</string>
+    <string name="library_status_error_title">Scan failed</string>
+    <string name="library_status_permission_denied_message">Read permission not granted. Allow access again or enable it in system settings.</string>
+    <string name="library_status_permission_action">Open Settings</string>
+    <string name="library_status_rescan_action">Rescan</string>
+    <string name="library_subtitle_count">Local scan results · %1$d songs</string>
+    <string name="library_count_format">%1$d songs</string>
+    <string name="queue_count_format">%1$d songs</string>
+    <string name="queue_subtitle_count">%1$s · %2$d songs</string>
+
+    <!-- Placeholders / misc -->
+    <string name="demo_badge">DEMO</string>
+    <string name="demo_hint">UI skeleton · playback arrives in a later release</string>
+    <string name="unknown_artist">Unknown artist</string>
+    <string name="unknown_album">Unknown album</string>
+    <string name="unknown_title">Unknown title</string>
+    <string name="no_song_selected">No track selected</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="error_permission_required">Local media read permission is missing</string>
+    <string name="time_zero">00:00</string>
+    <string name="settings_coming">Settings will be available in a later release</string>
+    <string name="innovation_coming">Innovation features arrive in phase two</string>
+
+    <!-- Playback state -->
+    <string name="play_state_loading">Loading</string>
+    <string name="play_state_playing">Playing</string>
+    <string name="play_state_paused">Paused</string>
+    <string name="play_state_ready">Ready</string>
+    <string name="play_state_failed">Playback failed</string>
+    <string name="playback_error_format">Playback failed: %1$s</string>
+    <string name="player_album_suffix">%1$s</string>
+
+    <!-- Search / sort / library sync -->
+    <string name="search_hint">Search songs, artists, or albums</string>
+    <string name="cd_search_clear">Clear search</string>
+    <string name="cd_sort">Sort by</string>
+    <string name="sort_recent">Recently Added</string>
+    <string name="sort_title">Title</string>
+    <string name="sort_artist">Artist</string>
+    <string name="sort_duration">Duration</string>
+    <string name="sort_current_format">Sorted by: %1$s</string>
+    <string name="library_count_search_format">%1$d / %2$d songs</string>
+    <string name="library_subtitle_search">Showing %1$d of %2$d songs</string>
+    <string name="library_status_search_empty_title">No matching songs</string>
+    <string name="library_status_search_empty_message">No songs matched "%1$s". Try another keyword.</string>
+    <string name="library_current_removed">The current song was removed from the library. Playback switched.</string>
+
+    <!-- Playback error / skip notices -->
+    <string name="playback_skip_broken">Skipped a file that cannot be played</string>
+    <string name="playback_all_broken">No file in the queue can be played</string>
+    <string name="playback_seek_pending">Seeking; applies once ready</string>
+    <string name="error_playback_failed">Playback failed</string>
+    <string name="error_playback_all_broken">No file in the queue can be played</string>
+    <string name="error_playback_media">MediaPlayer error (what=%1$d, extra=%2$d)</string>
+
+    <!-- P2 foreground service notification -->
+    <string name="notification_channel_playback">Playback Controls</string>
+    <string name="notification_channel_playback_desc">Track info and playback controls while playing in the background</string>
+
+    <!-- v0.5.1 theme switcher -->
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_hint">Light / Dark / System; changes apply instantly</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_cancel">Cancel</string>
+
+    <!-- v0.8.2 i18n language switcher -->
+    <string name="settings_section_language">Language</string>
+    <string name="settings_section_language_hint">Applies immediately</string>
+    <string name="settings_language_system">System</string>
+    <string name="settings_language_zh">Chinese</string>
+    <string name="settings_language_en">English</string>
+    <string name="cd_language_system">Follow system language</string>
+    <string name="cd_language_zh">Switch to Simplified Chinese</string>
+    <string name="cd_language_en">Switch to English</string>
+
+    <!-- v0.6.0 P5 audio focus notices -->
+    <string name="focus_denied">Another app has audio focus, so playback is unavailable right now</string>
+    <string name="focus_lost">Playback was handed back to the system. Resume manually.</string>
+    <string name="focus_paused">Audio focus was taken, playback paused</string>
+    <string name="focus_ducked">Volume lowered (another app is playing)</string>
+    <string name="focus_resumed">Playback resumed</string>
+
+    <!-- v0.6.0 P5 passenger presentation -->
+    <string name="passenger_badge">Passenger</string>
+    <string name="passenger_title">Passenger Controls</string>
+    <string name="passenger_empty">Nothing playing right now</string>
+    <string name="passenger_queue_format">Queue: %1$d songs</string>
+    <string name="passenger_queue_next_format">Queue: %1$d songs · Next: %2$s</string>
+    <string name="passenger_rewind_10">-10s</string>
+    <string name="passenger_forward_10">+10s</string>
+    <string name="cd_passenger_rewind_10">Rewind 10 seconds</string>
+    <string name="cd_passenger_forward_10">Forward 10 seconds</string>
+    <string name="cd_passenger_close">Close passenger screen and release display</string>
+    <string name="passenger_released">Passenger display released. Tap Passenger at the top to reopen.</string>
+
+    <!-- v0.7.0 INN settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Appearance · Language · Innovation · Audio Tuning · About</string>
+    <string name="cd_settings_back">Back to main screen</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_appearance_hint">Changes apply instantly and your choice is remembered</string>
+    <string name="settings_section_innovation">Innovation</string>
+    <string name="settings_section_innovation_hint">Visualizer is ready; the passenger screen supports lyrics and cover fallback</string>
+    <string name="settings_innovation_visualizer">Audio Visualizer</string>
+    <string name="settings_innovation_visualizer_desc">Opens automatically after about 15 seconds idle, or open it manually</string>
+    <string name="settings_innovation_pet">Passenger Mascot</string>
+    <string name="settings_innovation_pet_desc">This public build does not bundle the mascot model or runtime; the passenger screen always falls back to the album cover</string>
+    <string name="settings_innovation_pet_hint">Shown on the passenger screen only; never on the driver display</string>
+    <string name="settings_innovation_visualizer_preview">Preview</string>
+    <string name="cd_visualizer_preview">Preview audio visualizer</string>
+    <string name="visualizer_eyebrow">NOW PLAYING</string>
+    <string name="visualizer_hint">Rhythm visuals synthesized from playback progress; the microphone is never recorded</string>
+    <string name="cd_visualizer_close">Close visualizer</string>
+    <string name="settings_section_audio">Audio Tuning</string>
+    <string name="settings_section_audio_hint">The equalizer applies to the current playback and rebinds automatically on track change</string>
+    <string name="eq_preset_off">Off</string>
+    <string name="eq_preset_pop">Pop</string>
+    <string name="eq_preset_rock">Rock</string>
+    <string name="eq_preset_vocal">Vocal</string>
+    <string name="eq_preset_bass">Bass Boost</string>
+    <string name="settings_eq_current_format">Current preset: %1$s</string>
+    <string name="settings_eq_bass">Bass</string>
+    <string name="settings_eq_treble">Treble</string>
+    <string name="settings_eq_value_format">%1$+d</string>
+    <string name="settings_eq_reset">Reset to Default</string>
+    <string name="settings_eq_reset_done">Default tone restored</string>
+    <string name="settings_eq_status_ok">Equalizer connected</string>
+    <string name="settings_eq_status_unsupported">Equalizer not supported on this device</string>
+    <string name="settings_eq_status_saved">Saved · applies during playback</string>
+    <string name="settings_eq_status_saved_unsupported">Equalizer not supported; preset saved only</string>
+    <string name="settings_eq_applied_toast">Switched to %1$s; applies during playback</string>
+    <string name="settings_eq_unsupported_toast">Equalizer not supported; preset saved but will not take effect</string>
+    <string name="settings_eq_state_selected">Selected</string>
+    <string name="settings_eq_state_unselected">Not selected</string>
+    <string name="settings_section_bluetooth">Bluetooth Audio</string>
+    <string name="settings_bluetooth_title">Bluetooth settings</string>
+    <string name="settings_bluetooth_desc">Pair devices in system settings; playback switches to Bluetooth output automatically</string>
+    <string name="settings_bluetooth_open_failed">No Bluetooth settings screen on this device</string>
+    <string name="cd_bluetooth_row">Open system Bluetooth settings</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_about_theme_format">Current theme: %1$s</string>
+    <string name="settings_about_device_format">Device: %1$s · Android %2$s</string>
+    <string name="settings_about_storage_format">Library: internal storage · %1$d songs</string>
+    <string name="settings_about_hint">AutoMediaPlayer in-car local player · plays without a network</string>
+
+    <!-- v0.8.0 UI additions -->
+    <string name="cd_visualizer_open">Open audio visualizer</string>
+    <string name="visualizer_entry">Visualizer</string>
+    <string name="settings_about_pet_credit">Passenger mascot: this public build does not bundle the mascot model or runtime; the passenger screen falls back to the album cover</string>
+    <string name="mode_description_format">Playback mode: %1$s</string>
+
+    <!-- v0.8.5 passenger display reopen -->
+    <string name="passenger_open_action">Passenger</string>
+    <string name="cd_passenger_open">Open passenger display</string>
+    <string name="passenger_opened">Passenger display opened</string>
+    <string name="passenger_no_display">No passenger display detected</string>
+<!-- v0.9.1 audiobooks -->
+    <string name="tab_music">Music</string>
+    <string name="tab_audiobook">Audiobooks</string>
+    <string name="search_hint_audiobook">Search audiobooks</string>
+    <string name="audiobook_badge">AB</string>
+    <string name="audiobook_speed_default">1.0×</string>
+    <string name="audiobook_speed_notice">Playback speed %1$s</string>
+    <string name="cd_audiobook_speed">Playback speed %1$s; tap to change</string>
+    <string name="audiobook_resume_notice">Resumed at %1$s</string>
+    <string name="library_count_audiobook_format">%1$d books</string>
+    <string name="library_subtitle_audiobook_count">Local audiobooks · %1$d total</string>
+    <string name="library_count_search_audiobook_format">%1$d / %2$d books</string>
+    <string name="library_subtitle_audiobook_search">%1$d matches · %2$d total</string>
+    <string name="library_status_audiobook_empty_title">No audiobooks yet</string>
+    <string name="library_status_audiobook_empty_message">Put audiobooks under "Music/Audiobooks" and rescan to listen here.</string>
+    <string name="library_status_music_empty_title">No music tracks</string>
+    <string name="library_status_music_empty_message">Your library currently only has audiobooks — switch to the Audiobooks tab.</string>
+<!-- v0.9.2 · LRC lyrics -->
+    <string name="lyrics_empty">No lyrics</string>
+    <string name="cd_lyrics">Lyrics</string>
+    <!-- v0.9.4 · settings categories / reset all / passenger settings entry -->
+    <string name="settings_category_appearance">Appearance</string>
+    <string name="settings_category_audio">Audio</string>
+    <string name="settings_category_language">Language</string>
+    <string name="settings_category_innovation">Innovation</string>
+    <string name="settings_category_about">About</string>
+    <string name="settings_reset_all">Reset all settings</string>
+    <string name="settings_reset_all_confirm_title">Reset all settings</string>
+    <string name="settings_reset_all_confirm_message">This restores theme, language, equalizer and innovation switches to their defaults. Your songs and playback position are not deleted.</string>
+    <string name="settings_reset_all_done">Settings reset</string>
+    <string name="settings_pet_credit_short">This public build does not bundle the passenger mascot model; the stage falls back to the album cover</string>
+    <string name="cd_passenger_settings">Open settings</string>
+    <string name="passenger_settings_unavailable">Cannot open settings on passenger display</string>
+    <!-- v0.9.7 · full app on passenger display -->
+    <string name="passenger_open_main">Open library</string>
+    <string name="cd_passenger_open_main">Open the full app on the passenger display</string>
+    <string name="passenger_main_unavailable">Cannot open the app on the passenger display</string>
+    <!-- v0.9.5 · audiobook chapters -->
+    <string name="audiobook_book_chapters">%1$d chapters</string>
+    <string name="audiobook_book_progress">At ch. %1$d · %2$s</string>
+    <string name="audiobook_not_started">Not started</string>
+    <string name="audiobook_chapter_label">Ch. %1$d</string>
+    <string name="audiobook_chapter_current">%1$s · Now</string>
+    <string name="audiobook_chapter_progress">%1$s · %2$s in</string>
+    <string name="cd_audiobook_book">Open chapters of %1$s</string>
+    <string name="cd_audiobook_chapter">Play chapter %1$d, %2$s</string>
+    <string name="audiobook_back_to_books">Back to books</string>
+    <!-- v0.9.6 · in-app keyboard / pinyin input -->
+    <string name="keyboard_language_cn">中</string>
+    <string name="keyboard_language_en">EN</string>
+    <string name="keyboard_language_toggle">Switch Chinese / English input</string>
+    <string name="keyboard_numbers">123</string>
+    <string name="keyboard_letters">ABC</string>
+    <string name="cd_keyboard_numbers">Switch to numbers and symbols</string>
+    <string name="cd_keyboard_letters">Switch to letters</string>
+    <string name="keyboard_space">Space</string>
+    <string name="keyboard_backspace">Backspace</string>
+    <string name="keyboard_search">Done</string>
+    <string name="keyboard_hide">Hide keyboard</string>
+    <string name="keyboard_candidates_empty">Pinyin candidates appear here</string>
+    <string name="keyboard_candidate_cd">Choose candidate %1$s</string>
+    <!-- v0.9.8 · 网络电台 -->
+    <string name="tab_radio">Radio</string>
+    <string name="radio_search_hint">Search stations</string>
+    <string name="radio_network">Internet radio</string>
+    <string name="radio_live">Live</string>
+    <string name="radio_connecting">Connecting…</string>
+    <string name="radio_playing">On air</string>
+    <string name="radio_connect_failed">Station failed to connect · tap to retry</string>
+    <string name="radio_connect_timeout">Station connection timed out</string>
+    <string name="radio_retry">Retry</string>
+    <string name="radio_lyric_placeholder">Live radio · no lyrics</string>
+    <string name="radio_add_url">Add station</string>
+    <string name="radio_add_title">Add custom station</string>
+    <string name="radio_url_hint">Paste a stream URL (http:// or https://)</string>
+    <string name="radio_url_invalid">Invalid URL. Enter an http or https stream</string>
+    <string name="radio_custom_badge">Custom</string>
+    <string name="radio_badge">Live</string>
+    <string name="radio_count_format">%1$d stations</string>
+    <string name="radio_count_search_format">%1$d / %2$d stations</string>
+    <string name="radio_subtitle_count">Internet radio · %1$d stations</string>
+    <string name="radio_subtitle_search">%1$d matches · %2$d total</string>
+    <string name="radio_empty_title">No stations</string>
+    <string name="radio_empty_message">If the built-in list failed to load, use Add station to paste your own stream URL.</string>
+    <string name="radio_search_empty_title">No stations found</string>
+    <string name="radio_search_empty_message">No station matches %1$s. Try another keyword or category.</string>
+    <string name="radio_add_blocked">Cannot add stations while driving</string>
+    <string name="radio_add_success">Added station %1$s</string>
+    <string name="radio_cancel">Cancel</string>
+    <string name="radio_confirm">Add</string>
+    <string name="cd_radio_add">Add custom station</string>
+    <string name="cd_radio_live">Live radio station</string>
+
+    <!-- v0.10.0 · passenger mascot and custom-drawn lyrics -->
+    <string name="mascot_bubble_1">This line sounds so good~</string>
+    <string name="mascot_bubble_2">Sing along with me!</string>
+    <string name="mascot_bubble_3">High note coming up~</string>
+    <string name="mascot_bubble_4">Love this beat!</string>
+    <string name="mascot_bubble_5">Happy listening today!</string>
+    <string name="mascot_bubble_6">Passenger seat, belt on!</string>
+    <string name="passenger_lyrics_drag_hint">Drag to browse · release to return to current</string>
+    <string name="usb_mounted_refreshing">USB storage detected, refreshing library</string>
+    <string name="usb_removed_notice">USB storage removed, its songs were removed</string>
+    <string name="usb_removed_playing_paused">USB storage removed, playback paused</string>
+    <string name="usb_installer_skipped">Skipped system installer partition</string>
+</resources>

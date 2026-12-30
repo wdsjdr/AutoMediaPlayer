@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    v0.8.0 · UI — 列表行。序号列保留（默认隐藏），选中态由 bg_track_item 的
+    左侧色条 + 底色承担；封面缩略图改为方形小图。
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/row_library"
+    android:background="@drawable/bg_track_item"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/space_12"
+    android:paddingEnd="@dimen/space_12">
+
+    <TextView
+        android:id="@+id/textItemIndex"
+        android:layout_width="@dimen/space_40"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-condensed"
+        android:fontFeatureSettings="tnum"
+        android:gravity="center"
+        android:textColor="@color/text_tertiary"
+        android:textSize="@dimen/text_caption"
+        android:visibility="gone"
+        tools:text="01"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@+id/viewItemPlayingBar"
+        android:layout_width="@dimen/playing_bar_width"
+        android:layout_height="@dimen/space_32"
+        android:layout_marginEnd="@dimen/space_8"
+        android:background="@drawable/bg_play_indicator"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <FrameLayout
+        android:layout_width="@dimen/cover_small"
+        android:layout_height="@dimen/cover_small"
+        android:background="@drawable/bg_cover_small"
+        android:clipToOutline="true">
+
+        <ImageView
+            android:id="@+id/imageItemPlaceholder"
+            android:layout_width="@dimen/icon_sm"
+            android:layout_height="@dimen/icon_sm"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_music_note"
+            android:tint="@color/text_tertiary" />
+
+        <ImageView
+            android:id="@+id/imageItemCover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            tools:visibility="visible" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_16"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textItemTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_body_sm"
+            tools:text="夜航船" />
+
+        <TextView
+            android:id="@+id/textItemArtist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_caption"
+            tools:text="Demo Artist · Demo Album" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textItemDuration"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_12"
+        android:fontFamily="sans-serif-condensed"
+        android:fontFeatureSettings="tnum"
+        android:textColor="@color/text_tertiary"
+        android:textSize="@dimen/text_caption"
+        tools:text="04:12" />
+</LinearLayout>

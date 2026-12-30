@@ -1,0 +1,34 @@
+# Gradle
+.gradle/
+build/
+app/build/
+/kotlin/
+.kotlin/
+
+# Local Android SDK path (machine specific, never commit)
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Signing material
+*.jks
+*.keystore
+
+# Captures / native build
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Logs
+*.log
+
+# 注意：gradle/wrapper/gradle-wrapper.jar、gradlew、gradlew.bat、licenses/、docs/images/ 
+# 属于工程与文档的一部分，必须保留在版本库中，不要加入忽略规则。

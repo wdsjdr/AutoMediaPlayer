@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    v0.8.0 · UI — 播放页。
+    封面贴左、曲目信息竖排在右，进度条横贯整幅底部，传输键单独成一行。
+    与旧版差异：去掉封面外发光框与「信息 + 进度 + 传输」三段式，
+    改为「封面 + 右侧信息列 / 底部通栏进度 / 传输键行」。
+    全部 id 保持不变。
+
+    v0.8.0 · UI fix — 1920x720@213dpi 车机上可用高度只有约 540dp：
+      * 封面改用 SquareFrameLayout，永远 1:1（上限 cover_frame，行高不足时等比收缩）
+      * 时间码移到进度条两端，省下一整行，给封面与专辑行腾出高度
+      * 传输键行 88dp → 72dp，顶部留白与底部留白收紧
+      * 专辑行单行省略 + minHeight 24dp，播放提示条 36dp → 32dp
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_panel"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/content_padding_h"
+    android:paddingTop="@dimen/content_padding_v"
+    android:paddingEnd="@dimen/content_padding_h"
+    android:paddingBottom="@dimen/space_8">
+
+    <!-- 顶部：封面 + 曲目信息 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.example.automediaplayer.ui.SquareFrameLayout
+            android:layout_width="@dimen/cover_frame"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_cover"
+            android:clipToOutline="true">
+
+            <ImageView
+                android:id="@+id/imageCover"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/cd_cover"
+                android:scaleType="centerCrop"
+                android:visibility="gone"
+                tools:ignore="ImageContrastCheck" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_cover_outline"
+                android:clickable="false"
+                android:focusable="false"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/textCoverGlyph"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="sans-serif-medium"
+                android:includeFontPadding="false"
+                android:text="♪"
+                android:textColor="@color/cover_glyph"
+                android:textSize="@dimen/text_cover_glyph" />
+        </com.example.automediaplayer.ui.SquareFrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_40"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.16"
+                android:text="@string/now_playing"
+                android:textAllCaps="true"
+                android:textColor="@color/accent"
+                android:textSize="@dimen/text_micro" />
+
+            <!-- v0.9.2 · 标题固定单行 + marquee：长标题不再换行推挤下方控件 -->
+            <TextView
+                android:id="@+id/textTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4"
+                android:ellipsize="marquee"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center_vertical"
+                android:includeFontPadding="false"
+                android:marqueeRepeatLimit="marquee_forever"
+                android:maxLines="1"
+                android:minHeight="48dp"
+                android:singleLine="true"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_display"
+                tools:text="夜航船" />
+
+            <TextView
+                android:id="@+id/textArtist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_body"
+                tools:text="Demo Artist" />
+
+            <!-- 单行省略 + 最小行高，720p 车机上不再被父容器纵向裁切 -->
+            <TextView
+                android:id="@+id/textAlbum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:minHeight="24dp"
+                android:gravity="center_vertical"
+                android:textColor="@color/text_tertiary"
+                android:textSize="@dimen/text_label"
+                tools:text="Demo Album · 2026" />
+
+            <!-- v0.9.2 · 歌词 / 警告共用固定高度行：切换显示不推动下方进度条与按钮 -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="32dp"
+                android:layout_marginTop="@dimen/space_8">
+
+                <TextView
+                    android:id="@+id/textLyricPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="@dimen/text_caption"
+                    tools:text="夜色落在车窗上" />
+
+                <TextView
+                    android:id="@+id/textPlaybackNotice"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@android:color/transparent"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:textColor="@color/text_warning_muted"
+                    android:textSize="@dimen/text_caption"
+                    android:visibility="invisible"
+                    tools:text="已跳过无法播放的文件" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 底部：通栏进度 + 两端时间码，占用整行 48dp 的触摸区 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/space_48"
+        android:layout_marginTop="@dimen/space_8"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/textElapsed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-condensed"
+            android:fontFeatureSettings="tnum"
+            android:minWidth="64dp"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_time"
+            tools:text="01:26" />
+
+        <SeekBar
+            android:id="@+id/seekProgress"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/space_48"
+            android:layout_weight="1"
+            android:max="100"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:progress="34"
+            android:progressDrawable="@drawable/seekbar_track"
+            android:progressTint="@color/accent"
+            android:splitTrack="false"
+            android:thumb="@drawable/seekbar_thumb"
+            android:thumbTint="@null" />
+
+        <TextView
+            android:id="@+id/textDuration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-condensed"
+            android:fontFeatureSettings="tnum"
+            android:gravity="end"
+            android:minWidth="64dp"
+            android:textColor="@color/text_tertiary"
+            android:textSize="@dimen/text_time"
+            tools:text="04:12" />
+    </LinearLayout>
+
+    <!-- 传输键行：模式在左，键组居中，状态在右 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/transport_row_height"
+        android:layout_marginTop="@dimen/space_8"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/btnMode"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/touch_target"
+            android:background="@drawable/bg_control_soft"
+            android:clickable="true"
+            android:defaultFocusHighlightEnabled="false"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/control_height"
+                android:background="@android:color/transparent"
+                android:gravity="center_vertical"
+                android:minWidth="@dimen/control_min_width"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/space_20"
+                android:paddingEnd="@dimen/space_20">
+
+                <ImageView
+                    android:id="@+id/iconMode"
+                    android:layout_width="@dimen/icon_sm"
+                    android:layout_height="@dimen/icon_sm"
+                    android:contentDescription="@string/cd_play_mode"
+                    android:src="@drawable/ic_repeat"
+                    android:tint="@color/text_secondary" />
+
+                <TextView
+                    android:id="@+id/textMode"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_8"
+                    android:textColor="@color/text_primary"
+                    android:textSize="@dimen/text_body_sm"
+                    tools:text="列表循环" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- v0.9.1 有声书倍速：仅当前曲目为有声书时可见，点按循环档位 -->
+        <LinearLayout
+            android:id="@+id/btnSpeed"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/touch_target"
+            android:layout_marginStart="@dimen/space_12"
+            android:background="@drawable/bg_control_soft"
+            android:clickable="true"
+            android:defaultFocusHighlightEnabled="false"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/control_height"
+                android:background="@android:color/transparent"
+                android:gravity="center_vertical"
+                android:minWidth="120dp"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/space_20"
+                android:paddingEnd="@dimen/space_20">
+
+                <ImageView
+                    android:layout_width="@dimen/icon_sm"
+                    android:layout_height="@dimen/icon_sm"
+                    android:contentDescription="@null"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_clock"
+                    android:tint="@color/accent" />
+
+                <TextView
+                    android:id="@+id/textSpeed"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_8"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/audiobook_speed_default"
+                    android:textColor="@color/accent"
+                    android:textSize="@dimen/text_body_sm"
+                    tools:text="1.0×" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/btnPrevious"
+            android:defaultFocusHighlightEnabled="false"
+            android:layout_width="@dimen/transport_button_size"
+            android:layout_height="@dimen/transport_button_size"
+            android:background="@drawable/bg_icon_ghost"
+            android:contentDescription="@string/cd_previous"
+            android:padding="@dimen/transport_button_padding"
+            android:src="@drawable/ic_skip_previous"
+            android:tint="@color/text_primary" />
+
+        <ImageButton
+            android:id="@+id/btnPlayPause"
+            android:defaultFocusHighlightEnabled="false"
+            android:layout_width="@dimen/play_button_size"
+            android:layout_height="@dimen/play_button_size"
+            android:layout_marginStart="@dimen/space_24"
+            android:layout_marginEnd="@dimen/space_24"
+            android:background="@drawable/bg_play_button"
+            android:contentDescription="@string/play"
+            android:padding="@dimen/play_button_padding"
+            android:src="@drawable/ic_play"
+            android:tint="@color/play_icon" />
+
+        <ImageButton
+            android:id="@+id/btnNext"
+            android:defaultFocusHighlightEnabled="false"
+            android:layout_width="@dimen/transport_button_size"
+            android:layout_height="@dimen/transport_button_size"
+            android:background="@drawable/bg_icon_ghost"
+            android:contentDescription="@string/cd_next"
+            android:padding="@dimen/transport_button_padding"
+            android:src="@drawable/ic_skip_next"
+            android:tint="@color/text_primary" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <!-- v0.8.0 · UI fix — one-tap visualizer entry, labelled instead of a bare icon -->
+        <LinearLayout
+            android:id="@+id/btnVisualizer"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/touch_target"
+            android:background="@drawable/bg_control_soft"
+            android:clickable="true"
+            android:contentDescription="@string/cd_visualizer_open"
+            android:defaultFocusHighlightEnabled="false"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/control_height"
+                android:background="@android:color/transparent"
+                android:gravity="center_vertical"
+                android:minWidth="@dimen/control_min_width"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/space_20"
+                android:paddingEnd="@dimen/space_20">
+
+                <ImageView
+                    android:layout_width="@dimen/icon_sm"
+                    android:layout_height="@dimen/icon_sm"
+                    android:contentDescription="@null"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_equalizer"
+                    android:tint="@color/accent" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_8"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/visualizer_entry"
+                    android:textColor="@color/accent"
+                    android:textSize="@dimen/text_body_sm" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textPlayState"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/control_height"
+            android:layout_marginStart="@dimen/space_12"
+            android:gravity="center_vertical"
+            android:includeFontPadding="false"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_body_sm"
+            tools:text="已暂停" />
+    </LinearLayout>
+</LinearLayout>
